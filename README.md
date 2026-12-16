@@ -12,6 +12,12 @@ I build practical software, explore security, and enjoy turning data into useful
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
+## 📊 GitHub stats
+
+![Abhinav’s GitHub stats](https://github-readme-stats.vercel.app/api?username=BroCoder007&show_icons=true&theme=transparent)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BroCoder007&layout=compact&theme=transparent)
+
 ## 🚀 Selected projects
 
 ### [🎣 Department of Phisheries](https://github.com/BroCoder007/Department_Of_Phisheries)
